@@ -96,8 +96,6 @@ machine without needing a separate virtual machine or dual-booting.
 
 Open Powershell and install Ubuntu 27.04 via powershell: wsl --install Ubuntu-26.04 --location C:\WSL\ --name Ubuntu-27.04
 
-Startar Ubuntu-27.04...
-Provisioning the new WSL instance Ubuntu-27.04
 This might take a while...
 
 ---------------------------------------
