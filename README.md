@@ -128,6 +128,43 @@ Both **X11** and **Wayland** configurations are explored where possible.
       
 ---
 
+# Ubuntu 27.04 and Cinnamon Desktop
+
+How to install Cinnamon desktop via Ununtu 27.04 - WSL - GITHUB - TEXT
+
+    https://github.com/vinberg88/ubuntu/blob/main/Ubuntu-27.04-Cinnamon.txt
+
+How to install Cinnamon desktop via Ununtu 27.04 - WSL - YouTUBE - MOVIE
+
+    Comming SONE....
+
+<p align="center">
+      <a href="https://github.com/vinberg88/ubuntu/blob/main/Ubuntu-27.04-Cinnamon.txt">
+<img width="1920" height="1080" alt="Ubuntu-27 04-cinnamon" src="https://github.com/user-attachments/assets/0fe8df8b-3a31-4f07-9063-394685a2c3e1" />
+</p>
+
+About Cinnamon Desktop - https://ubuntucinnamon.org
+
+Community-driven, featuring Linux Mint’s Cinnamon Desktop with Ubuntu at the core, packed fast and full
+of features, here is the most traditionally modern desktop you will ever love. Cinnamon takes the more traditional
+approach of a GNOME 2 and MATE-like desktop. Similar to Windows 7, it is easy to transition from your Windows
+system to Ubuntu Cinnamon, and even if you still prefer to keep Windows on the side, you can always dual-boot
+Windows and Ubuntu Cinnamon.
+
+About Ubuntu Tenacious T-Rex 27.04 - https://ubuntu.com
+
+Ubuntu is an ancient African word meaning ‘humanity to others’. It is often described as reminding us that ‘I am what I am
+because of who we all are’. We bring the spirit of Ubuntu to the world of computers and software. The Ubuntu 
+distribution represents the best of what the world’s software community has shared with the world. Canonical is the
+publisher of Ubuntu. Members of the Canonical team lead aspects of Ubuntu such as the kernel, default desktop,
+foundations, security, OpenStack, and Kubernetes. The first official Ubuntu release — Version 4.10, codenamed
+the ‘Warty Warthog’ — was launched in October 2004, and sparked dramatic global interest as thousands of free
+software enthusiasts and experts joined the Ubuntu community.
+
+Regards Mattias Vinberg - SwEden - Cinnamon - Ubuntu 27.04
+
+---
+
 # Ubuntu 26.04 and NIRI desktop via Wayland.
 
 How to install NIRI desktop via Ubuntu - https://github.com/vinberg88/ubuntu/blob/main/Ubuntu-26.04-NIRI.txt
