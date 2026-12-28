@@ -1,7 +1,7 @@
 Ubuntu 27.04 and Cinnamon desktop - Install Cinnamon via Ubutnu - WSL - Windows 11 - Linux - X410 - 2026
 
 How to install Cinnamon desktop via Ununtu 27.04 - WSL - GITHUB - TEXT
-Coming SONE....
+https://github.com/vinberg88/ubuntu/blob/main/Ubuntu-27.04-Cinnamon.txt
 
 How to install Cinnamon desktop via Ununtu 27.04 - WSL - YouTUBE - MOVIE
 Coming SONE....
