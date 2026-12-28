@@ -1,0 +1,487 @@
+Ubuntu 27.04 and Cinnamon desktop - Install Cinnamon via Ubutnu - WSL - Windows 11 - Linux - X410 - 2026
+
+How to install Cinnamon desktop via Ununtu 27.04 - WSL - GITHUB - TEXT
+Coming SONE....
+
+How to install Cinnamon desktop via Ununtu 27.04 - WSL - YouTUBE - MOVIE
+Coming SONE....
+
+Thank you for testing Cinnamon desktop via Ununtu 27.04 Tenacious T-Rex ❤️
+
+We will install Ubuntu 27.04 via powershell: wsl --install Ubuntu-26.04 --location C:\WSL\Ubuntu-27.04 --name Ubuntu-27.04
+
+Tools that i use for WSL and Ubuntu Tenacious T-Rex 27.04 - 2026 - Cinnamon Desktop
+
+X410 - Xserver for windows 11 - So you have a Desktop TO See in Windows 11.
+https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
+
+Raft WSL - Handel WSL image easy and Linux for WSL and Windows 11.
+https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+WSL UI - This tool is free and works like Raft WSL.
+https://apps.microsoft.com/detail/9p8548knj2m9?hl=sv-SE&gl=SE
+
+                        ....                   
+              .',:clooo:  .:looooo:.           
+           .;looooooooc  .oooooooooo'          OS: Ubuntu Tenacious T-Rex - x86_64 for WSL
+        .;looooool:,''.  :ooooooooooc          
+       ;looool;.         'oooooooooo,          Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+      ;clool'             .cooooooc.  ,,       
+         ...                ......  .:oo,      Host: Windows Subsystem for Linux - Ubuntu-27.04 (3.0.5.0)
+  .;clol:,.                        .loooo'     
+ :ooooooooo,                        'ooool     OS: Windows 11 Pro for Workstations (26H2) x86_64
+'ooooooooooo.                        loooo.    
+'ooooooooool                         coooo.    Media: Mattias Vinberg - Stockholm - Sweden - 2026
+ ,loooooooc.                        .loooo.    
+   .,;;;'.                          ;ooooc     FIND MORE FOR WSL VIA GITHUB - https://github.com/vinberg88
+       ...                         ,ooool.     
+    .cooooc.              ..',,'.  .cooo.      EMAIL: vinberg@duck.com
+      ;ooooo:.           ;oooooooc.  :l.       
+       .coooooc,..      coooooooooo.           Look for more desktop for UBUNTU - https://github.com/vinberg88/ubuntu
+         .:ooooooolc:. .ooooooooooo'           
+           .':loooooo;  ,oooooooooc            Liunx/Win Desktop - Cinnamon - Windows 11 - Ubuntu Tenacious T-Rex 27.04
+               ..';::c'  .;loooo:'             
+
+
+About Ubuntu Tenacious T-Rex 27.04 - https://ubuntu.com
+
+Ubuntu is an ancient African word meaning ‘humanity to others’.
+It is often described as reminding us that ‘I am what I am
+because of who we all are’. We bring the spirit of Ubuntu
+to the world of computers and software. The Ubuntu 
+distribution represents the best of what the world’s software
+community has shared with the world. Canonical is the
+publisher of Ubuntu. Members of the Canonical team lead
+aspects of Ubuntu such as the kernel, default desktop,
+foundations, security, OpenStack, and Kubernetes. 
+The first official Ubuntu release — Version 4.10, codenamed
+the ‘Warty Warthog’ — was launched in October 2004, and
+sparked dramatic global interest as thousands of free
+software enthusiasts and experts joined the Ubuntu community.
+Ubuntu today has many flavours and dozens of specialised 
+derivatives. There are also special editions for servers, OpenStack
+clouds, and connected devices. All editions share common
+infrastructure and software, making Ubuntu a unique single
+platform that scales from consumer electronics to the desktop
+and up into the cloud for enterprise computing.
+
+About Cinnamon Desktop - https://ubuntucinnamon.org
+
+Community-driven, featuring Linux Mint’s Cinnamon 
+Desktop with Ubuntu at the core, packed fast and full
+of features, here is the most traditionally modern desktop
+you will ever love. Cinnamon takes the more traditional
+approach of a GNOME 2 and MATE-like desktop. Similar to
+Windows 7, it is easy to transition from your Windows
+system to Ubuntu Cinnamon, and even if you still prefer
+to keep Windows on the side, you can always dual-boot
+Windows and Ubuntu Cinnamon.
+
+Want more stuff about WSL - Windows 11 - MICROSOFT - Linux - DESKTOPS
+
+https://github.com/vinberg88
+
+OLD PAGE - https://github.com/vinberg88/opensuse
+
+Want more for ubuntu - https://github.com/vinberg88/ubuntu
+
+Wsl info page - https://vinberg88.github.io
+
+WSL stands for Windows Subsystem for Linux, a feature of Windows that
+allows users to run a Linux environment directly on their Windows
+machine without needing a separate virtual machine or dual-booting.
+
+-------------------------------------------------------------
+
+Lets start install Ubuntu 27.04 and Cinnamon desktop - 2026
+
+Open Powershell and install Ubuntu 27.04 via powershell: wsl --install Ubuntu-26.04 --location C:\WSL\ --name Ubuntu-27.04
+
+---------------------------------------------------------------
+
+Update Repos from Ubuntu 26.04 to Ubuntu Tenacious T-Rex 27.04
+
+sudo cp /etc/apt/sources.list.d/ubuntu.sources /etc/apt/sources.list.d/ubuntu.sources.bak
+sudo sed -i 's/resolute/tenacious/g' /etc/apt/sources.list.d/ubuntu.sources
+
+---------------------------------------------------------------
+
+Install Programs for UBUNTU 27.04 and Cinnamon desktop - THIS TAKE SOME TIME =]
+
+sudo apt update
+
+sudd apt install systemd dbus* dbus-broker* dialog rsync -y
+sudo apt install dbus-daemon* wsl* -y
+
+sudo systemctl disable dbus-broker
+sudo systemctl enable dbus
+
+sudo mkdir -p /run/dbus
+sudo chown messagebus:messagebus /run/dbus
+
+---------------------------------------------------------------
+
+Reboot UBUNTU 27.04 - Reboot UBUNTU 27.04 - Reboot UBUNTU 27.04
+
+---------------------------------------------------------------
+
+Update All after install - UPDATE SYSTEM - UBUNTU 27.04
+
+sudo apt update && sudo apt dist-upgrade
+
+---------------------------------------------------------------
+
+Type this in terminsl: lsb_release -a
+
+IF TOU SEE SOMETHING LIKE THIS YOU ARE ON UBUNTU 27.04
+
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu Tenacious T-Rex (development branch)
+Release:        27.04
+Codename:       tenacious
+
+Thank you for install Cinnamon and Ubuntu Tenacious T-Rex 27.04 ❤️
+
+----------------------------------------------
+                        ....                   
+              .',:clooo:  .:looooo:.           
+           .;looooooooc  .oooooooooo'          OS: Ubuntu Tenacious T-Rex - x86_64 for WSL
+        .;looooool:,''.  :ooooooooooc          
+       ;looool;.         'oooooooooo,          Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+      ;clool'             .cooooooc.  ,,       
+         ...                ......  .:oo,      Host: Windows Subsystem for Linux - Ubuntu-27.04 (3.0.5.0)
+  .;clol:,.                        .loooo'     
+ :ooooooooo,                        'ooool     OS: Windows 11 Pro for Workstations (26H2) x86_64
+'ooooooooooo.                        loooo.    
+'ooooooooool                         coooo.    Media: Mattias Vinberg - Stockholm - Sweden - 2026
+ ,loooooooc.                        .loooo.    
+   .,;;;'.                          ;ooooc     FIND MORE FOR WSL VIA GITHUB - https://github.com/vinberg88
+       ...                         ,ooool.     
+    .cooooc.              ..',,'.  .cooo.      EMAIL: vinberg@duck.com
+      ;ooooo:.           ;oooooooc.  :l.       
+       .coooooc,..      coooooooooo.           Look for more desktop for UBUNTU - https://github.com/vinberg88/ubuntu
+         .:ooooooolc:. .ooooooooooo'           
+           .':loooooo;  ,oooooooooc            Liunx/Win Desktop - Cinnamon - Windows 11 - Ubuntu Tenacious T-Rex 27.04
+               ..';::c'  .;loooo:'             
+
+----------------------------------------------
+
+Save time and install firefox and thunderbird via snapd - UBUNTU 27.04
+
+sudo apt install snapd* -y
+sudo snap install core
+sudo snap install snapd
+sudo snap install firefox
+sudo snap install thunderbird
+
+-------------------------------------------------------------
+
+Time to install Cinnamon desktop for Ubuntu 27.04.
+
+sudo add-apt-repository universe
+
+sudo systemctl daemon-reload
+
+sudo apt install gdm3 -y
+
+sudo apt install cinnamon-desktop-environment* -y
+
+sudo apt install cinnamon*
+
+SELCET GDM3 IF ASKED UNDER INSTALLATION.
+
+sudo apt install libgtk2* appmenu* ubuntu-system-service* systemd-services* luit* gnome-software gnome-software-plugin-flatpak -y
+
+-------------------------------------------------------------
+
+Install some more Programs for Ubuntu 27.04 and Cinnamon dekstop - 2026
+
+sudo apt install mate* libgtk2* flatpak* appmenu* ubuntu-system-service* systemd-services* luit* gnome-software gnome-software-plugin-flatpak pip* -y
+
+sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+sudo flatpak install flathub com.rafaelmardojai.Blanket
+
+-------------------------------------------------------------
+
+INSTALL MORE PROGRAMS FOR Cinnamon Desktop and Ubuntu 27.04
+
+sudo apt install tasksel -y
+
+Run tasksel from Ubuntu terminal: sudo tasksel 
+
+CLICK on Cinnamon and Debian desktop Environment in TERMINAL and install =]
+
+---------------------------------------------------------------
+
+Install ffmpeg, MPV and other stuff for MEDIA for UBUNTU 27.04
+
+sudo apt install celluloid -y
+sudo apt install yt-dlp -y
+sudo apt install mpv-mpris -y
+sudo apt install mpv -y
+sudo apt install ffmpeg* -y
+
+----------------------------------------------
+                        ....                   
+              .',:clooo:  .:looooo:.           
+           .;looooooooc  .oooooooooo'          OS: Ubuntu Tenacious T-Rex - x86_64 for WSL
+        .;looooool:,''.  :ooooooooooc          
+       ;looool;.         'oooooooooo,          Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+      ;clool'             .cooooooc.  ,,       
+         ...                ......  .:oo,      Host: Windows Subsystem for Linux - Ubuntu-27.04 (3.0.5.0)
+  .;clol:,.                        .loooo'     
+ :ooooooooo,                        'ooool     OS: Windows 11 Pro for Workstations (26H2) x86_64
+'ooooooooooo.                        loooo.    
+'ooooooooool                         coooo.    Media: Mattias Vinberg - Stockholm - Sweden - 2026
+ ,loooooooc.                        .loooo.    
+   .,;;;'.                          ;ooooc     FIND MORE FOR WSL VIA GITHUB - https://github.com/vinberg88
+       ...                         ,ooool.     
+    .cooooc.              ..',,'.  .cooo.      EMAIL: vinberg@duck.com
+      ;ooooo:.           ;oooooooc.  :l.       
+       .coooooc,..      coooooooooo.           Look for more desktop for UBUNTU - https://github.com/vinberg88/ubuntu
+         .:ooooooolc:. .ooooooooooo'           
+           .':loooooo;  ,oooooooooc            Liunx/Win Desktop - Cinnamon - Windows 11 - Ubuntu Tenacious T-Rex 27.04
+               ..';::c'  .;loooo:'             
+
+----------------------------------------------
+
+Install Audio Packages for UBUNTU 27.04 and Cinnamon Desktop
+
+sudo apt install -y \
+  pulseaudio \
+  pipewire \
+  pipewire-pulse \
+  alsa-utils
+
+---------------------------------------------------------------
+
+Extra to install so all works for Ubuntu 27.04 and Cinnamon Desktop
+
+sudo apt install git wget curl bash pipx dracut net-tools dbus-x11 dbus systemd ibus npm pip dialog -y
+
+sudo apt install xorg* kwin* x11* qt5* gtk* -y
+
+---------------------------------------------------------------
+
+Network for UBUNTU 27.04 and Cinnamon Desktop
+
+sudo apt install \
+openssh-client openssh-server \
+mosh net-tools nmap \
+wireguard openvpn
+sudo apt install liblinear-tools liblinear-dev ncat ndiff zenmap molly-guard -y
+
+---------------------------------------------------------------
+
+Install this small program - Fastfetch for Ubuntu 27.04 and Cinnamon Desktop
+
+sudo apt install fastfetch -y
+
+To test type this in terminal: fastfetch
+
+                        ....                   
+              .',:clooo:  .:looooo:.           
+           .;looooooooc  .oooooooooo'          OS: Ubuntu Tenacious T-Rex - x86_64 for WSL
+        .;looooool:,''.  :ooooooooooc          
+       ;looool;.         'oooooooooo,          Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+      ;clool'             .cooooooc.  ,,       
+         ...                ......  .:oo,      Host: Windows Subsystem for Linux - Ubuntu-27.04 (3.0.5.0)
+  .;clol:,.                        .loooo'     
+ :ooooooooo,                        'ooool     OS: Windows 11 Pro for Workstations (26H2) x86_64
+'ooooooooooo.                        loooo.    
+'ooooooooool                         coooo.    Media: Mattias Vinberg - Stockholm - Sweden - 2026
+ ,loooooooc.                        .loooo.    
+   .,;;;'.                          ;ooooc     FIND MORE FOR WSL VIA GITHUB - https://github.com/vinberg88
+       ...                         ,ooool.     
+    .cooooc.              ..',,'.  .cooo.      EMAIL: vinberg@duck.com
+      ;ooooo:.           ;oooooooc.  :l.       
+       .coooooc,..      coooooooooo.           Look for more desktop for UBUNTU - https://github.com/vinberg88/ubuntu
+         .:ooooooolc:. .ooooooooooo'           
+           .':loooooo;  ,oooooooooc            Liunx/Win Desktop - Cinnamon - Windows 11 - Ubuntu Tenacious T-Rex 27.04
+               ..';::c'  .;loooo:'             
+
+----------------------------------------------
+
+Install Google Chrome Browser - Ubuntu 27.04 
+
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo apt install ./google-chrome-stable_current_amd64.deb -y
+
+----------------------------------
+
+Install Visual studio Code - Microsoft - Ubuntu 27.04 Resolute Raccoon
+
+sudo apt-get install wget gpg
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
+sudo install -D -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/packages.microsoft.gpg
+echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/keyrings/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" |sudo tee /etc/apt/sources.list.d/vscode.list > /dev/null
+rm -f packages.microsoft.gpg
+sudo apt install apt-transport-https apt -y
+sudo apt update
+sudo apt install code -y
+
+----------------------------------
+
+Install Gimp 3 and Libre Office for Ubuntu 27.04
+
+sudo apt install gimp libreoffice -y
+
+----------------------------------------------
+
+Install Blanket - Listen to sounds - Ubuntu 27.04 Ubuntu Tenacious T-Rex
+
+sudo apt install blanket -y
+
+----------------------------------------------
+
+                        ....                   
+              .',:clooo:  .:looooo:.           
+           .;looooooooc  .oooooooooo'          OS: Ubuntu Tenacious T-Rex - x86_64 for WSL
+        .;looooool:,''.  :ooooooooooc          
+       ;looool;.         'oooooooooo,          Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+      ;clool'             .cooooooc.  ,,       
+         ...                ......  .:oo,      Host: Windows Subsystem for Linux - Ubuntu-27.04 (3.0.5.0)
+  .;clol:,.                        .loooo'     
+ :ooooooooo,                        'ooool     OS: Windows 11 Pro for Workstations (26H2) x86_64
+'ooooooooooo.                        loooo.    
+'ooooooooool                         coooo.    Media: Mattias Vinberg - Stockholm - Sweden - 2026
+ ,loooooooc.                        .loooo.    
+   .,;;;'.                          ;ooooc     FIND MORE FOR WSL VIA GITHUB - https://github.com/vinberg88
+       ...                         ,ooool.     
+    .cooooc.              ..',,'.  .cooo.      EMAIL: vinberg@duck.com
+      ;ooooo:.           ;oooooooc.  :l.       
+       .coooooc,..      coooooooooo.           Look for more desktop for UBUNTU - https://github.com/vinberg88/ubuntu
+         .:ooooooolc:. .ooooooooooo'           
+           .':loooooo;  ,oooooooooc            Liunx/Win Desktop - Cinnamon - Windows 11 - Ubuntu Tenacious T-Rex 27.04
+               ..';::c'  .;loooo:'             
+
+
+----------------------------------------------
+
+Spotify for Linux is also released as a Debian package.
+Our aim is that it should work with the latest Long
+Term Support release of Ubuntu, but we will try to make
+it work for other releases of Ubuntu and Debian as well.
+
+curl -sS https://download.spotify.com/debian/pubkey_5384CE82BA52C83A.asc | sudo gpg --dearmor --yes -o /etc/apt/trusted.gpg.d/spotify.gpg
+echo "deb https://repository.spotify.com stable non-free" | sudo tee /etc/apt/sources.list.d/spotify.list
+sudo apt-get update && sudo apt-get install spotify-client
+
+---------------------------------------------------------------
+
+Install Programs for UBUNTU 27.04 - Some extra STUFF =] - 2026
+
+sudo apt install git wget curl bash pipx dracut net-tools dbus-x11 dbus* systemd ibus npm pip dialog -y
+
+sudo apt install xorg* kwin* x11* qt5* gtk* fonts-firacode -y
+
+sudo apt install gvfs* build-essential* unzip -y
+ 
+sudo apt install weston* mesa* wayland* -y
+
+---------------------------------------------------------------
+
+Fix IP problem for X410. Cant find screen problem. Look for ip adress in windows terminal / PowerShell: ipconfig
+
+Save IP from PowerSHEL HERE: 172.28.32.1
+
+NOTE - Importent to look for ip. Last lines are IP-numbers for WSL.
+
+GO BACK TO Ubuntu 27.04 Terminal AND COPY AND PASTE THIS IN TERMINAL.
+
+sudo apt install systemd-resolved
+
+sudo systemctl unmask systemd-resolved.service
+sudo systemctl enable systemd-resolved.service
+
+sudo ls -l /etc/resolv.conf
+sudo mv /etc/resolv.conf /tmp/resolv.conf.bak
+sudo nano /etc/resolv.conf
+
+nameserver 172.28.32.1  <-- put your ip here and add nameserver.
+
+sudo chattr +i /etc/resolv.conf
+sudo systemctl restart systemd-resolved
+sudo cat /etc/resolv.conf
+
+DONE - alot of problem fixed =]
+
+-------------------------------
+
+Paste in terminal - All - Ubuntu 27.04 - Ubuntu Tenacious T-Rex
+
+xdg-user-dirs-update
+sudo systemctl set-default multi-user.target
+sudo systemctl set-default graphical.target
+sudo ln -fs /usr/lib/systemd/system/graphical.target /etc/systemd/system/default.target
+
+--------------------------------------------
+
+Type this in terminal and put your user there: sudo loginctl enable-linger adolf
+
+--------------------------------------------
+
+Make small script for Ubuntu 27.04 Tenacious T-Rex
+
+Copy this and paste in terminal: sudo nano ~/.bash_ubuntu_desktop
+
+Then add this script to terminal
+
+export XDG_SESSION_TYPE=x11
+export XDG_SESSION_CLASS=user
+export GDK_BACKEND=x11
+
+export LIBGL_ALWAYS_SOFTWARE=1
+
+------------------------------------------------------
+
+Reboot… Reboot… Reboot… Reboot… Ubuntu Ubuntu 27.04 Tenacious T-Rex
+
+---------------------------------------------------------------
+
+Now we can start Cinnamon Desktop for Ubuntu 27.04
+
+
+FIRST START X410 XSERVER THEN YOU START Ubuntu 27.04 VIA TERMINAL.
+
+
+Paste in terminal: export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2; exit;}'):0.0
+
+Paste in terminal: . ~/.bash_ubuntu_desktop
+
+Paste in terminal: dbus-launch cinnamon-session
+
+
+   Just wait when you start cinnamon desktop.. It will work fine via Ubuntu 27.04
+
+---------------------------------------------------------------
+
+Regards Mattias Vinberg - SwEden - Cinnamon - Ubuntu 27.04 - Ubuntu Tenacious T-Rex x86_64 - Linux - WSL - X410 - WINDOWS - 2026
+
+                        ....                   
+              .',:clooo:  .:looooo:.           
+           .;looooooooc  .oooooooooo'          OS: Ubuntu Tenacious T-Rex - x86_64 for WSL
+        .;looooool:,''.  :ooooooooooc          
+       ;looool;.         'oooooooooo,          Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+      ;clool'             .cooooooc.  ,,       
+         ...                ......  .:oo,      Host: Windows Subsystem for Linux - Ubuntu-27.04 (3.0.5.0)
+  .;clol:,.                        .loooo'     
+ :ooooooooo,                        'ooool     OS: Windows 11 Pro for Workstations (26H2) x86_64
+'ooooooooooo.                        loooo.    
+'ooooooooool                         coooo.    Media: Mattias Vinberg - Stockholm - Sweden - 2026
+ ,loooooooc.                        .loooo.    
+   .,;;;'.                          ;ooooc     FIND MORE FOR WSL VIA GITHUB - https://github.com/vinberg88
+       ...                         ,ooool.     
+    .cooooc.              ..',,'.  .cooo.      EMAIL: vinberg@duck.com
+      ;ooooo:.           ;oooooooc.  :l.       
+       .coooooc,..      coooooooooo.           Look for more desktop for UBUNTU - https://github.com/vinberg88/ubuntu
+         .:ooooooolc:. .ooooooooooo'           
+           .':loooooo;  ,oooooooooc            Liunx/Win Desktop - Cinnamon - Windows 11 - Ubuntu Tenacious T-Rex 27.04
+               ..';::c'  .;loooo:'             
+
+
+© 2026 Canonical Ltd - Ubuntu and Canonical are registered trademarks of Canonical Ltd.
+
+------------------------------------------------------
